@@ -1,0 +1,7 @@
+brand,official_count,source_url,source_label,observed_on
+すき家,1996,https://maps.sukiya.jp/api/search,sukiya_locator_api,2026-04-20
+バーガーキング,351,https://www.burgerking.co.jp/burgerking/BKJ0302.json,burgerking_locator_api,2026-04-20
+マクドナルド,3030,https://map.mcdonalds.co.jp/api/poi,mcdonalds_locator_api,2026-04-20
+モスバーガー,1289,https://www.mos.jp/data/shop/shop.json,mos_shop_json,2026-04-20
+吉野家,1286,https://stores.yoshinoya.com/yoshinoya/api/proxy2/shop/list,yoshinoya_locator_api,2026-04-20
+松屋,1190,https://pkg.navitime.co.jp/matsuyafoods/api/proxy2/shop/list,matsuya_locator_api,2026-04-20

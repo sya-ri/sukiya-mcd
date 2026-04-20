@@ -1,0 +1,18 @@
+[tools]
+python = "3.12"
+uv = "0.9.26"
+
+[env]
+_.python.venv = { path = ".venv", create = true }
+
+[tasks.install]
+run = "mise x -- uv sync --dev"
+
+[tasks.run]
+run = "mise x -- uv run python -m store_proximity_analysis.main run"
+
+[tasks.fetch-official-counts]
+run = "mise x -- uv run python -m store_proximity_analysis.main fetch-official-counts"
+
+[tasks.test]
+run = "mise x -- uv run python -m pytest"
